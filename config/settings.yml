@@ -1,0 +1,8 @@
+plugins:
+  zh_locale_split_fix_enabled:
+    default: true
+    client: false
+
+  zh_locale_split_fix_plain_zh_is_simplified:
+    default: false
+    client: false
